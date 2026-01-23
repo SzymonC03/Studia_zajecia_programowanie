@@ -5,6 +5,7 @@ def zad1(imiona):
     for imie in imiona:
         print(imie)
 
+
 lista = ["Szymon", "Paweł", "Norbert", "Szymon2", "Mei"]
 
 zad1(lista)
