@@ -1,9 +1,8 @@
-def zad3(x: int) -> bool:
-    return True if x % 2 == 0 else False
+from zad3klasy.Flat import Flat
+from zad3klasy.House import House
 
-parzysta = zad3(6)
-nieparzysta = zad3(9)
+flat = Flat(area=5, rooms=1, price=9999999, address="Tychy, ul. Jaracza 420", floor=1)
+house = House(area=150, rooms=6, price=500000, address="Katowice, ul. Piernika Starego Wielkodusznego 1", plot=500)
 
-print("Liczba parzysta" if parzysta else "Liczba nieparzysta")
-print(nieparzysta)
-print(parzysta)
+print(flat)
+print(house)
