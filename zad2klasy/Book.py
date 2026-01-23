@@ -1,7 +1,15 @@
 from zad2klasy.Library import Library
 
+
 class Book:
-    def __init__(self, library: Library, publication_date: str, author_name: str, author_surname: str, number_of_pages: int):
+    def __init__(
+        self,
+        library: Library,
+        publication_date: str,
+        author_name: str,
+        author_surname: str,
+        number_of_pages: int,
+    ):
         self.library = library
         self.publication_date = publication_date
         self.author_name = author_name
@@ -9,4 +17,7 @@ class Book:
         self.number_of_pages = number_of_pages
 
     def __str__(self):
-        return f"Book: {self.author_name} {self.author_surname}, published: {self.publication_date}, " f"pages: {self.number_of_pages}, in library -> ({self.library})"
+        return (
+            f"Book: {self.author_name} {self.author_surname}, published: {self.publication_date}, "
+            f"pages: {self.number_of_pages}, in library -> ({self.library})"
+        )

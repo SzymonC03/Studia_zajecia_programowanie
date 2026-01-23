@@ -13,9 +13,29 @@ b3 = Book(l2, "1954", "J.R.R.", "Tolkien", 420)
 b4 = Book(l2, "2014", "Olga", "Tokarczuk", 912)
 b5 = Book(l1, "1977", "Stephen", "King", 450)
 
-e1 = Employee("Marek", "Jankowski", "2010", "1975", "Gdańsk", "ul. Morska 5", "81-222", "601998772")
-e2 = Employee("Katarzyna", "Wójcik", "2022", "1998", "Wrocław", "ul. Świdnicka 10", "50-200", "505443221")
-e3 = Employee("Tomasz", "Mazur", "2019", "1992", "Gdańsk", "ul. Polna 3", "80-500", "722334455")
+e1 = Employee(
+    "Marek",
+    "Jankowski",
+    "2010",
+    "1975",
+    "Gdańsk",
+    "ul. Morska 5",
+    "81-222",
+    "601998772",
+)
+e2 = Employee(
+    "Katarzyna",
+    "Wójcik",
+    "2022",
+    "1998",
+    "Wrocław",
+    "ul. Świdnicka 10",
+    "50-200",
+    "505443221",
+)
+e3 = Employee(
+    "Tomasz", "Mazur", "2019", "1992", "Gdańsk", "ul. Polna 3", "80-500", "722334455"
+)
 
 s1 = Student("Alicja Bąk", [85, 92, 78])
 s2 = Student("Michał Król", [60, 45, 90])
@@ -26,6 +46,6 @@ o2 = Order(e2, s3, [b2, b3, b4], "2025-02-12")
 
 print("ZAMÓWIENIE NR 1")
 print(o1)
-print("\n" + "====="*21 + "\n")
+print("\n" + "=====" * 21 + "\n")
 print("ZAMÓWIENIE NR 2")
 print(o2)
