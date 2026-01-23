@@ -1,6 +1,7 @@
 from typing import Optional
 import requests
 
+
 class Brewery:
     def __init__(
         self,
