@@ -1,4 +1,4 @@
-from flask_app.app.models.rating import Rating
+from flask_app.app.model.rating import Rating
 import csv
 import os
 from flask_restful import Resource
@@ -7,7 +7,7 @@ from flask_restful import Resource
 class Ratings(Resource):
     def get(self):
         ratings_list = []
-        file_path = os.path.join(os.getcwd(), "data/ratings.csv")
+        file_path = os.path.join(os.getcwd(), "dane/ratings.csv")
         try:
 
             with open(file_path, mode="r", encoding="utf-8") as ratings_file:

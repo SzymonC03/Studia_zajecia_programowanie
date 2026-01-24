@@ -1,4 +1,4 @@
-from flask_app.app.models.movie import Movie
+from flask_app.app.model.movie import Movie
 import csv
 import os
 from flask_restful import Resource
@@ -8,7 +8,7 @@ class Movies(Resource):
     def get(self):
         movies_list = []
 
-        file_path = os.path.join(os.getcwd(), "data/movies.csv")
+        file_path = os.path.join(os.getcwd(), "dane/movies.csv")
 
         try:
             with open(file_path, mode="r", encoding="utf-8") as movies_file:

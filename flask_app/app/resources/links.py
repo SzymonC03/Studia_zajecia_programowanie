@@ -1,4 +1,4 @@
-from flask_app.app.models.link import Link
+from flask_app.app.model.link import Link
 import csv
 import os
 from flask_restful import Resource
@@ -7,7 +7,7 @@ from flask_restful import Resource
 class Links(Resource):
     def get(self):
         links_list = []
-        file_path = os.path.join(os.getcwd(), "data/links.csv")
+        file_path = os.path.join(os.getcwd(), "dane/links.csv")
         try:
 
             with open(file_path, mode="r", encoding="utf-8") as links_file:

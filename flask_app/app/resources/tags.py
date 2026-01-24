@@ -1,4 +1,4 @@
-from flask_app.app.models.tag import Tag
+from flask_app.app.model.tag import Tag
 import csv
 import os
 from flask_restful import Resource
@@ -7,7 +7,7 @@ from flask_restful import Resource
 class Tags(Resource):
     def get(self):
         tags_list = []
-        file_path = os.path.join(os.getcwd(), "data/tags.csv")
+        file_path = os.path.join(os.getcwd(), "dane/tags.csv")
         try:
 
             with open(file_path, mode="r", encoding="utf-8") as tags_file:
